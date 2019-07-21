@@ -8,23 +8,25 @@
     - low cost
     - flexibility
     - short terms
+
 * Types of EC2 - Letter + Generation or Version
-|Family|Speciality|Use Case|
-|--|--|--|
-|F1|Field Programmable Gate Array||
-|I3|||
-|G3|||
-|H1|||
-|T3|Lowest cost, General Purpose||
-|D2|||
-|R5|||
-|M5|||
-|C5|||
-|P3|||
-|X1|||
-|Z1D|||
-|A1|||
-|U-6tb1|||
+
+Family | Speciality | Use Case
+--- | --- | --- 
+F1|Field Programmable Gate Array|
+I3||
+G3||
+H1||
+T3|Lowest cost, General Purpose|
+D2||
+R5||
+M5||
+C5||
+P3||
+X1||
+Z1D||
+A1||
+U-6tb1||
 
 . EC2 Instance type - Mnemonics
     - F - FPGA
